@@ -30,13 +30,14 @@ export const siteConfig = {
 
   // ── Categories (translatable) ──────────────────────────────────────────
   categories: [
-    { slug: "keskkond", label: "Keskkond", labelEn: "Environment", color: "#E8F5EE", textColor: "#1B4332" },
-    { slug: "tervis", label: "Tervis", labelEn: "Health", color: "#FDE8E8", textColor: "#7C2D12" },
-    { slug: "kogukond", label: "Kogukond", labelEn: "Community", color: "#E8EDFA", textColor: "#1E3A5F" },
-    { slug: "teadus", label: "Teadus", labelEn: "Science", color: "#FEF3E2", textColor: "#7C4A03" },
-    { slug: "haridus", label: "Haridus", labelEn: "Education", color: "#F0EAF8", textColor: "#4A1E7C" },
-    { slug: "majandus", label: "Majandus", labelEn: "Economy", color: "#E8F4FD", textColor: "#1E4A6B" },
-    { slug: "kultuur", label: "Kultuur", labelEn: "Culture", color: "#FEF0E2", textColor: "#7C3A03" },
+    { slug: "tehnoloogia", label: "Tehnoloogia", labelEn: "Technology", color: "#E8F0FE", textColor: "#1A3A6B" },
+    { slug: "keskkond",    label: "Keskkond",    labelEn: "Environment", color: "#E8F5EE", textColor: "#1B4332" },
+    { slug: "tervis",      label: "Tervis",      labelEn: "Health",      color: "#FDE8E8", textColor: "#7C2D12" },
+    { slug: "kogukond",    label: "Kogukond",    labelEn: "Community",   color: "#E8EDFA", textColor: "#1E3A5F" },
+    { slug: "teadus",      label: "Teadus",      labelEn: "Science",     color: "#FEF3E2", textColor: "#7C4A03" },
+    { slug: "haridus",     label: "Haridus",     labelEn: "Education",   color: "#F0EAF8", textColor: "#4A1E7C" },
+    { slug: "majandus",    label: "Majandus",    labelEn: "Economy",     color: "#E8F4FD", textColor: "#1E4A6B" },
+    { slug: "kultuur",     label: "Kultuur",     labelEn: "Culture",     color: "#FEF0E2", textColor: "#7C3A03" },
   ],
 
   // ── Newsletter ─────────────────────────────────────────────────────────

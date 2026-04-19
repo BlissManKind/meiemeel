@@ -15,8 +15,15 @@ export const DEFAULT_SOURCES = [
   { name: "ERR Uudised", url: "https://www.err.ee/rss/uudised", locale: "et", category: "local" },
   { name: "ERR Teadus", url: "https://www.err.ee/rss/teadus", locale: "et", category: "science" },
 
+  // Technology & AI progress
+  { name: "MIT Technology Review", url: "https://www.technologyreview.com/feed/", locale: "en", category: "tehnoloogia" },
+  { name: "Wired", url: "https://www.wired.com/feed/rss", locale: "en", category: "tehnoloogia" },
+  { name: "The Verge", url: "https://www.theverge.com/rss/index.xml", locale: "en", category: "tehnoloogia" },
+  { name: "Ars Technica", url: "https://feeds.arstechnica.com/arstechnica/index", locale: "en", category: "tehnoloogia" },
+  { name: "Hacker News Best", url: "https://hnrss.org/best", locale: "en", category: "tehnoloogia" },
+
   // Environment & climate solutions
-  { name: "Carbon Brief", url: "https://www.carbonbrief.org/feed", locale: "en", category: "environment" },
+  { name: "Carbon Brief", url: "https://www.carbonbrief.org/feed", locale: "en", category: "keskkond" },
 
   // Health & wellbeing
   { name: "WHO News", url: "https://www.who.int/rss-feeds/news-english.xml", locale: "en", category: "health" },
