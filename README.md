@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Meie Meel — Newsletter Platform
 
-## Getting Started
+> A full-featured, self-hosted newsletter platform built with Next.js, SQLite, and Claude AI.
+> Designed for **Meie Meel** (meiemeel.ee) and sold as a marketplace template.
 
-First, run the development server:
+## Features
+
+- **Bilingual** — Estonian + English side by side
+- **Custom admin panel** — write, curate, schedule, and publish
+- **AI-powered news curation** — RSS aggregation + Claude AI scoring
+- **Self-hosted email** — Nodemailer, zero third-party data storage
+- **Social media automation** — Twitter/X, Facebook, LinkedIn
+- **SEO-first** — every issue and article is a public, indexed page
+- **Template-ready** — rebrand entirely via `.env` + `src/config/site.ts`
+- **Multi-editor** — admin + editor roles
+
+## Tech Stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Framework | Next.js 15 (App Router) | SSR + API routes + SEO |
+| Database | SQLite (better-sqlite3 + Drizzle ORM) | Zero cost, self-hosted |
+| Auth | NextAuth v5 | Session-based, credentials |
+| Email | Nodemailer | Full SMTP control, no third-party storage |
+| AI | Claude (Anthropic) | News scoring + article drafting |
+| Styling | Tailwind CSS | Rapid UI development |
+| Hosting | VPS (Hetzner/DigitalOcean) or Vercel + Turso | Flexible |
+
+## Quick Start
 
 ```bash
+# 1. Clone and install
+git clone https://github.com/BlissManKind/meiemeel.git
+cd meiemeel
+npm install
+
+# 2. Configure
+cp .env.example .env.local
+# Edit .env.local with your values
+
+# 3. Set up database
+npm run db:generate
+npm run db:migrate
+npm run db:seed
+
+# 4. Start
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# → http://localhost:3000        (public site)
+# → http://localhost:3000/admin  (admin panel)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Template Customization
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Buyers only need to change two files:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **`.env.local`** — site name, domain, colors, SMTP, API keys
+2. **`src/config/site.ts`** — categories, social links, newsletter settings
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Recommended: **Hetzner VPS** (€4/month) with:
+- Node.js + PM2
+- Nginx reverse proxy
+- Let's Encrypt SSL
+- Automated daily backups of `./data/meiemeel.db`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [ ] Article editor (rich text / markdown)
+- [ ] News feed curation UI
+- [ ] Issue builder + preview
+- [ ] Email send queue
+- [ ] Social post scheduler
+- [ ] Subscriber analytics
+- [ ] Archive pages
+- [ ] Stripe donations / subscriptions
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT — free to use, modify, and sell as a template.
