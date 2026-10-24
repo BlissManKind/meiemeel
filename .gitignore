@@ -45,3 +45,5 @@ next-env.d.ts
 # drizzle
 drizzle/meta/
 
+
+.claude/settings.local.json
